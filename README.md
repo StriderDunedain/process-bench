@@ -2,7 +2,7 @@
 
 A small Python toolkit for **process discovery, analysis, and reproducible benchmarking**.
 
-`procbench` started as a way to learn process mining by implementing the algorithms rather than treating them as black boxes. The project grew around one design question:
+`process-bench` started as a way to learn process mining by implementing the algorithms rather than treating them as black boxes. The project grew around one design question:
 
 > How can different discovery algorithms operate on the same event data and be evaluated without coupling the experiment to a particular model?
 
@@ -18,7 +18,7 @@ case-2    Register → Check → Reject
 case-3    Register → Check → Rework → Check → Approve
 ```
 
-`procbench` supports:
+`process-bench` supports:
 
 * **Directly-Follows discovery** with transition, start, and end frequencies
 * an educational **Alpha Miner** with causality, parallelism, and place candidates
@@ -134,7 +134,7 @@ Other CLI commands expose variant, performance, benchmark, and conformance analy
 
 ## Scope
 
-`procbench` is intentionally an **educational and experimental implementation**, not a replacement for mature process-mining frameworks.
+`process-bench` is intentionally an **educational and experimental implementation**, not a replacement for mature process-mining frameworks.
 
 The Alpha Miner is deliberately compact and retains limitations around noise, short loops, and candidate-search complexity. Conformance checking is transition-based rather than alignment-based, and XES and model-quality metrics are not implemented yet.
 
